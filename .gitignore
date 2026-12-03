@@ -1,0 +1,31 @@
+# --- Secrets (NEVER commit) ---
+.env
+*.env
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- IDE / OS ---
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# --- Distribution ---
+build/
+dist/
+*.egg-info/
+
+# --- Logs ---
+*.log

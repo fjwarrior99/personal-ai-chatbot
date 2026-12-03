@@ -1,0 +1,20 @@
+# ============================================================
+# Streamlit Configuration — Nova Personal AI Chatbot
+# ============================================================
+
+[theme]
+base = "dark"
+
+# --- Core palette ---
+primaryColor = "#3B82F6"            # electric blue
+backgroundColor = "#0A0E1A"         # deep navy
+secondaryBackgroundColor = "#111827" # slightly lighter navy (cards, sidebar)
+textColor = "#E5E7EB"               # soft white
+font = "sans serif"
+
+[server]
+headless = false
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
